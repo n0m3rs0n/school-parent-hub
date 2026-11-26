@@ -205,9 +205,8 @@ const Render = {
       const year = e.date.getFullYear();
       const startsYear = i === 0 || entries[i - 1].date.getFullYear() !== year;
       // Home visits are not Tuesday school sessions: label them clearly and
-      // warn that the standard assembly time/place may not apply. Details
-      // (8:00 AM–12:00 NN, up to 5 parents) confirmed by Nomerson for Dec 5.
-      // No meeting place was given, so none is shown.
+      // point to the Parent Volunteer Guide at the top of this page
+      // (Dec 5, 2026, 6:45 AM, ASHS FLC Cafeteria).
       const homeVisit = Schedule.isHomeVisit(e);
       const itemClass = 'td-schedule-item' +
         (passed ? ' is-passed' : '') +
@@ -224,7 +223,7 @@ const Render = {
             <span class="td-schedule-date visually-hidden">${Render.formatDate(e.date)}</span>
             ${homeVisit ? '<span class="td-tag td-tag--home">Home visit</span>' : ''}
             <span class="td-schedule-activity">${Render.escapeHtml(e.activity)}</span>
-            ${homeVisit && e.status !== 'note' ? '<p class="td-schedule-remarks td-home-note">Not a regular Tuesday session: runs 8:00 AM–12:00 NN, and up to 5 parents can join. The Tuesday assembly details above don’t apply; meeting place to be confirmed.</p>' : ''}
+            ${homeVisit && e.status !== 'note' ? '<p class="td-schedule-remarks td-home-note">Not a regular Tuesday session. See the <a href="#td-home-visit">Parent Volunteer Guide</a> above for the December 5, 2026 call time (6:45 AM, ASHS FLC Cafeteria) and what to do on the day.</p>' : ''}
             ${e.remarks ? `<p class="td-schedule-remarks">${Render.escapeHtml(e.remarks)}</p>` : ''}
           </div>
           <div class="td-schedule-status">${Render.statusBadge(e)}</div>

@@ -2157,3 +2157,240 @@ button {
 
 .news-all-photos::after { content: ' \2197'; margin-left: 6px; }
 .news-all-photos:hover { filter: brightness(1.1); }
+
+/* ---------- TD Home Visit volunteer guide ---------- */
+.td-page-intro {
+  position: static;
+  margin-bottom: var(--s-5);
+}
+
+.td-guide {
+  max-width: 44em;
+  margin: 0 0 var(--s-8);
+  padding-bottom: var(--s-6);
+  border-bottom: 1px solid var(--rule-strong);
+}
+
+.td-guide-kicker {
+  margin: 0 0 var(--s-2);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.td-guide-title {
+  margin: 0 0 var(--s-5);
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.td-guide-section + .td-guide-section {
+  margin-top: var(--s-6);
+}
+
+.td-guide-heading {
+  margin: 0 0 var(--s-3);
+  padding-bottom: var(--s-2);
+  border-bottom: 1px solid var(--rule);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+}
+
+.td-guide-subhead {
+  margin: var(--s-5) 0 var(--s-3);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.td-guide-section > .td-guide-subhead:first-of-type {
+  margin-top: 0;
+}
+
+.td-guide p {
+  margin: 0 0 var(--s-4);
+  font-size: 1.0625rem;
+  line-height: 1.7;
+}
+
+.td-checklist,
+.td-timeline {
+  margin: 0 0 var(--s-4);
+  padding: 0 0 0 1.25em;
+  font-size: 1.0625rem;
+  line-height: 1.65;
+}
+
+.td-checklist li,
+.td-timeline li {
+  margin: 0 0 var(--s-3);
+}
+
+.td-checklist li:last-child,
+.td-timeline li:last-child {
+  margin-bottom: 0;
+}
+
+.td-protocol {
+  margin: var(--s-4) 0 0;
+  padding: var(--s-4);
+  border-radius: var(--radius);
+  background: var(--accent-tint);
+}
+
+.td-protocol .td-guide-subhead {
+  margin-top: 0;
+}
+
+.td-protocol p:last-child {
+  margin-bottom: 0;
+}
+
+.td-sms-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  margin: 0 0 var(--s-5);
+  border: 1px solid var(--rule);
+  border-radius: var(--radius);
+}
+
+.td-sms-table {
+  width: 100%;
+  min-width: 32rem;
+  border-collapse: collapse;
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+.td-sms-table th,
+.td-sms-table td {
+  padding: var(--s-3) var(--s-4);
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--rule);
+}
+
+.td-sms-table th {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  background: var(--accent-tint);
+}
+
+.td-sms-table tr:last-child td {
+  border-bottom: 0;
+}
+
+.td-sms-table code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+  font-size: 0.8125rem;
+  word-break: break-word;
+}
+
+.td-faq {
+  margin: 0 0 var(--s-4);
+}
+
+.td-faq-item {
+  padding: var(--s-4) 0;
+  border-bottom: 1px solid var(--rule);
+}
+
+.td-faq-item:first-child {
+  padding-top: 0;
+}
+
+.td-faq dt {
+  margin: 0 0 var(--s-2);
+  font-weight: 600;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+}
+
+.td-faq dd {
+  margin: 0;
+  font-size: 1.0625rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+.td-thanks {
+  margin-top: var(--s-5);
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
+.td-tuesday-title {
+  font-size: 1.75rem;
+}
+
+@media (min-width: 900px) {
+  .td-guide-title {
+    font-size: 2.125rem;
+  }
+
+  .td-tuesday-title {
+    font-size: 2.125rem;
+  }
+}
+
+@media (max-width: 639px) {
+  .td-sms-table {
+    min-width: 0;
+  }
+
+  .td-sms-table thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .td-sms-table,
+  .td-sms-table tbody,
+  .td-sms-table tr,
+  .td-sms-table td {
+    display: block;
+    width: 100%;
+  }
+
+  .td-sms-table tr {
+    padding: var(--s-3) 0;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .td-sms-table tr:last-child {
+    border-bottom: 0;
+  }
+
+  .td-sms-table td {
+    padding: var(--s-1) var(--s-4);
+    border-bottom: 0;
+  }
+
+  .td-sms-table td::before {
+    display: block;
+    margin-bottom: 2px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-text);
+    content: attr(data-label);
+  }
+}
